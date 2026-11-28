@@ -6,7 +6,7 @@ import MessageList from "./MessageList";
 import EmojiPicker from "emoji-picker-react";
 
 
-const socket = io("https://chat-app-backend-ruby-eta.vercel.app");
+const socket = io("https://chatappbackend-473f.onrender.com/");
 
 export const Chat = ({ user }) => {
   const [users, setUsers] = useState([]);
@@ -45,7 +45,7 @@ export const Chat = ({ user }) => {
     const fetchUsers = async () => {
       try {
         const { data } = await axios.get(
-          "https://chat-app-backend-ruby-eta.vercel.app/users",
+          "https://chatappbackend-473f.onrender.com/users",
           {
             params: { currentUser: user.username },
           }
