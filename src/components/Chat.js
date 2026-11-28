@@ -152,7 +152,7 @@ export const Chat = ({ user }) => {
   const fetchMessages = async (receiver) => {
     try {
       const { data } = await axios.get(
-        "https://chat-app-backend-ruby-eta.vercel.app/messages",
+        "https://chatappbackend-473f.onrender.com/messages",
         {
           params: {
             sender: user.username,
