@@ -8,7 +8,7 @@ const Register = ({ setUser }) => {
 
   const handleRegister = async () => {
     try {
-      const { data } = await axios.post("https://chat-app-backend-ruby-eta.vercel.app/auth/register", {
+      const { data } = await axios.post("https://chatappbackend-473f.onrender.com/auth/register", {
         username,
         password,
       });
